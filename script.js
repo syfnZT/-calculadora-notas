@@ -17,6 +17,5 @@ let suma=notas.reduce((a,b) => a+b, 0);
 let media = suma / notas.length;
 alert("Tienes "+ notas.length + "notas.Media: "+ media.toFixed(2));
   }
-  
-    }
+    
 window.onload = calcularMedia;
